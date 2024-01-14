@@ -28,8 +28,11 @@ Escape from Tarkov is up to date and **RUN THE GAME AT LEAST ONCE**
 2. Inside this folder create 3 more folders called 'Game', 'Launcher', and 'Server'. Your folder structure should resemble below
 
 SIT/
+
 ├── server/      # SPT-Aki Server / SIT Server Mod
+
 ├── game/        # EFT Client
+
 └── launcher/    # SIT Manager
 
 4. Copy all the files from your **'live'** Escape From Tarkov folder to your 'Game' Folder. It should resemble the image below
