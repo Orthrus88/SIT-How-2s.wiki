@@ -16,7 +16,9 @@ This is for all the clients only and these steps should be completed in order. W
 Escape from Tarkov is up to date and **RUN THE GAME AT LEAST ONCE**
 ### Downloads
 [SPT AKI Server 3.7.6](https://pixeldrain.com/u/jCCfDEsi)
+
 [SIT Server Mod](https://github.com/stayintarkov/SIT.Aki-Server-Mod/releases)
+
 [SIT Manager](https://github.com/stayintarkov/SIT.Manager/releases/latest/download/SIT.Manager.zip)
 
 ## Install Steps
