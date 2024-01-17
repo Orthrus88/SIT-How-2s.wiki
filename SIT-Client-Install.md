@@ -14,7 +14,9 @@ Escape from Tarkov is up to date and **RUN THE GAME AT LEAST ONCE**
 2. Create a new folder to house your client 'Game' and 'Launcher' folders. i.e. a folder called SIT
 3. Inside this folder create 2 more folders called 'Game' and 'Launcher'. Your folder structure should resemble below
 SIT/
+
 ├── Game/
+
 └── Launcher/
 4. Copy all the files from your **'live'** Escape From Tarkov folder to your 'Game' Folder. It should resemble the image below
 ![](https://i.imgur.com/QGBbogr.png)
