@@ -18,6 +18,7 @@ SIT/
 ├── Game/
 
 └── Launcher/
+
 4. Copy all the files from your **'live'** Escape From Tarkov folder to your 'Game' Folder. It should resemble the image below
 ![](https://i.imgur.com/QGBbogr.png)
 5. Download the latest downgrader from [HERE](https://discord.com/channels/1175114933713776690/1191743370326982686)
