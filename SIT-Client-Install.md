@@ -13,6 +13,7 @@ Escape from Tarkov is up to date and **RUN THE GAME AT LEAST ONCE**
 1. Download the latest [SIT Manager](https://github.com/stayintarkov/SIT.Manager/releases/latest/download/SIT.Manager.zip)
 2. Create a new folder to house your client 'Game' and 'Launcher' folders. i.e. a folder called SIT
 3. Inside this folder create 2 more folders called 'Game' and 'Launcher'. Your folder structure should resemble below
+
 SIT/
 
 ├── Game/
