@@ -62,10 +62,10 @@ SIT/
 
 	- Navigate to ```Server\user\mods\SITCoop\config```. Right click the 'coopConfig.json' file and select 'edit in notepad'.
 	- Edit the 'externalIP' to match that of your Radmin IP. (This is the IP under your computer name)
-		![](https://i.imgur.com/MHrNEmu.png)
+	![](https://i.imgur.com/MHrNEmu.png)
 	- Navigate to ```Server\Aki_Data\Server\configs```. Right click the 'http.json' file and select 'edit in notepad'.
 	- Edit the 'ip' to match that of your Radmin IP as well.
-		![](https://i.imgur.com/E5kvr7A.png)
+	![](https://i.imgur.com/E5kvr7A.png)
 	- Continue to Step 13
 
 - If you are using port forwarding follow this section. **Note:** If you are unfamiliar on what port forwarding is I recommend to use the Radmin option. If you are still set to do it this way and are unfamiliar check out this [guide](https://portforward.com/how-to-port-forward/#how-to-set-up-a-port-forward). As there are a lot of different configurations for how your individual network is setup this section will be extreemly vague. 
