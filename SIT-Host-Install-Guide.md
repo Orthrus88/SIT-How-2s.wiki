@@ -59,7 +59,7 @@ SIT/
 ![](https://i.imgur.com/lLoH6ib.png)
 12. Configure IP Settings
 ### - If you are using Radmin follow this section
-	
+
 	- Navigate to ```Server\user\mods\SITCoop\config```. Right click the 'coopConfig.json' file and select 'edit in notepad'.
 	- Edit the 'externalIP' to match that of your Radmin IP. (This is the IP under your computer name)
 		![](https://i.imgur.com/MHrNEmu.png)
