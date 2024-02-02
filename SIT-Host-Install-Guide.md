@@ -75,9 +75,12 @@ SIT/
 	- Allow ports 6969 and 6970 through the firewall of the PC that will be hosting the server
 	- Navigate to ```Server\user\mods\SITCoop\config```. Right click the 'coopConfig.json' file and select 'edit in notepad'.
 	- Edit the 'externalIP' to match that of the computers IP that is hosting the server.
+
 	![](https://i.imgur.com/MHrNEmu.png)
+
 	- Navigate to ```Server\Aki_Data\Server\configs```. Right click the 'http.json' file and select 'edit in notepad'.
 	- Edit the 'ip' to match that of the computers IP that is hosting the server as well.
+
 	![](https://i.imgur.com/E5kvr7A.png)
 
 13. Navigate to the ```SIT\server``` directory, run the 'Aki.Server.exe', and minimize the window. This will need to be running anytime you wish to play SIT.
