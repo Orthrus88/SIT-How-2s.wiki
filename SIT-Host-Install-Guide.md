@@ -58,7 +58,7 @@ SIT/
 11. Next extract the 'SIT.Manager.zip' and copy the contents to the 'Launcher' folder. It should resemble the image below.
 ![](https://i.imgur.com/lLoH6ib.png)
 12. Configure IP Settings
-- If you are using Radmin follow this section
+### - If you are using Radmin follow this section
 	
 	- Navigate to ```Server\user\mods\SITCoop\config```. Right click the 'coopConfig.json' file and select 'edit in notepad'.
 	- Edit the 'externalIP' to match that of your Radmin IP. (This is the IP under your computer name)
@@ -68,7 +68,7 @@ SIT/
 		![](https://i.imgur.com/E5kvr7A.png)
 	- Continue to Step 13
 
-- If you are using port forwarding follow this section. **Note:** If you are unfamiliar on what port forwarding is I recommend to use the Radmin option. If you are still set to do it this way and are unfamiliar check out this [guide](https://portforward.com/how-to-port-forward/#how-to-set-up-a-port-forward). As there are a lot of different configurations for how your individual network is setup this section will be extreemly vague. 
+### - If you are using port forwarding follow this section. **Note:** If you are unfamiliar on what port forwarding is I recommend to use the Radmin option. If you are still set to do it this way and are unfamiliar check out this [guide](https://portforward.com/how-to-port-forward/#how-to-set-up-a-port-forward). As there are a lot of different configurations for how your individual network is setup this section will be extreemly vague. 
 	- Please do the research necessary for your particular system. This will just be a basic guide for the steps. How to accomplish time will be on you.
 
 	- Port forward your router. Set ports 6969 and 6970 to point to the IP of the PC where the server will be running.
